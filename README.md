@@ -12,7 +12,7 @@ It consolidates P&L, customer, product and operational metrics into a single int
 > [Business Insights 360 – Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiZGZiYjQ5ZGEtMDhjZi00OWMyLTg2NWQtOWY2OGM1ODhiMTFkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=b1dbc120d476602b1d4d)
 
 > **Static version (optional):**  
-> [PDF Report](https://github.com/Adarsha-B-V/Business-Insights_360/blob/main/BI-360_report.pdf))
+> [PDF Report](https://github.com/Adarsha-B-V/Business-Insights_360/blob/main/BI-360_report.pdf)
 
 ---
 
